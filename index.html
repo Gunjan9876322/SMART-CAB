@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SmartCab - Online Cab Booking</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>🚖 SmartCab</h1>
+    <p>Book your ride instantly!</p>
+    <input id="pickup" placeholder="Enter pickup location" />
+    <input id="drop" placeholder="Enter drop location" />
+    <select id="cabType">
+      <option value="Mini">Mini</option>
+      <option value="Sedan">Sedan</option>
+      <option value="SUV">SUV</option>
+    </select>
+    <input type="number" id="distance" placeholder="Enter distance (km)" />
+    <button onclick="bookRide()">Book Ride</button>
+    <p id="result"></p>
+  </div>
+
+  <div id="map"></div>
+
+  <script src="firebase.js"></script>
+  <script src="script.js"></script>
+  <script src="https://maps.googleapis.com/maps/api/js?key=YOUR_API_KEY&libraries=places"></script>
+</body>
+</html>
